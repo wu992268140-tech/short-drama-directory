@@ -113,6 +113,7 @@ Official links only. A dash (–) means the platform has no official website or 
 | PlotCraft Films | [plotcraft-films.com](https://www.plotcraft-films.com) | [App Store](https://apps.apple.com/us/app/plotcraft-films/id6788956365) | [Google Play](https://play.google.com/store/apps/details?id=com.plotcraftfilms.app) |
 | Felveria | [viscame.com](https://viscame.com) | [App Store](https://apps.apple.com/us/app/felveria-drama-stories/id6784058421) | [Google Play](https://play.google.com/store/apps/details?id=com.lithored.rovelo.app) |
 | Novique | [noviboo.com](https://noviboo.com) | [App Store](https://apps.apple.com/us/app/novique-nonstop-drama-tv/id6771766380) | [Google Play](https://play.google.com/store/apps/details?id=com.noviboo.psjowls.novel) |
+| Infinite Drama | [infinitedrama.top](https://infinitedrama.top) | – | – |
 
 To get a full catalog of all dramas across these websites, visit [Dramadex](https://www.dramadex.com).
 
